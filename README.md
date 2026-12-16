@@ -1,22 +1,13 @@
 # Ved Panse
 
-I work on getting heavy computation to run within tight memory, latency and hardware constraints. Lately, that has meant embedded systems, runtimes, scheduling and distributed execution.
+What amazes me about computers is how much they can do when you change the way you represent a problem. Sometimes the most interesting optimization isn't a faster algorithm, but figuring out how to avoid doing most of the work in the first place.
 
-## Work
+While working on Falcon Eye, I had to deal with over 40 GB of terrain data on an STM32H745 microcontroller. The display needed to run at 30 FPS, entirely offline. Since only a small part of the terrain was visible at any given time, the problem became one of spatial indexing, compression, selective decompression and memory management. I spent months experimenting with how to store terrain tiles in flash and decompress them in parallel.
 
-- **Apple (iOS Keyboard Infrastructure)** — On-device context processing and task scheduling in Swift and Objective-C.
-- **Falcon Eye** — Built a terrain compression and tile-loading pipeline for an offline synthetic-vision system: 40+ GB of terrain data rendered at 30 FPS on an STM32H745 microcontroller.
-- **Daemon** — Built a robotic execution engine on a Raspberry Pi 4B that discovers hardware capabilities and translates plans into dependency-ordered commands.
+My time working on the iOS keyboard at Apple got me thinking about a different kind of constraint: **when does a computation stop being useful?** In a system that responds to a person in real time, finishing a task isn't necessarily the right thing to do. Sometimes the context has already changed, and the best thing a scheduler can do is cancel the task.
 
-## Projects & research
+I've been exploring the layer between mathematical operations and the hardware that executes them. Take matrix multiplication. The mathematics doesn't change between an Arm CPU and an NVIDIA GPU, but the useful memory layouts, tile sizes, and costs of moving data do. I'm interested in how a runtime can account for those differences without requiring the programmer to write a completely separate implementation for every device.
 
-- [**ShardWise**](https://github.com/VedPanse/shardwise) — Distributed execution in Rust. Implemented DAG validation and dependency scheduling; working toward replicated metadata and fault-tolerant task recovery.
-- [**DeepTrace**](https://github.com/VedPanse/DeepTrace) — Research on history selection for AI code security reviews. In a 36-case evaluation, providing unfiltered history increased correct verdicts from 20/36 to 26/36.
-- [**SimWorld**](https://github.com/VedPanse/SimWorld-Verification) — Navigation research using trajectory-based loop detection, reward shaping and replanning.
-- [**Javelin**](https://github.com/VedPanse/javelin-lang) — A domain-specific language for GUI generation in Python.
+I'm also interested in what happens when a computation spans multiple machines. With ShardWise, I'm experimenting with dependency graphs and scheduling in Rust, with the goal of recovering partially completed computations after machine failures. I have the dependency scheduler implemented; the replication and recovery mechanisms are still a work in progress.
 
-## Other things I do
-
-Competitive programming (7th/60, ICPC SoCal 2026) and mathematics (2nd, Integration Bee).
-
-[vedpanse.com](https://vedpanse.com) · [Contact](https://vedpanse.com#contact)
+Outside of systems, I really enjoy mathematics, competitive programming and numerical linear algebra. I like problems where the hard part is finding a better way to look at them.

@@ -1,17 +1,27 @@
-![Ved Panse — systems, performance and mathematics, with a rotating wireframe cube](cube.svg)
+![Ved Panse — rotating ASCII cube](ascii-cube.svg)
 
 # Ved Panse
 
-I like making computation fit the hardware it runs on.
+I work on systems under tight memory, latency and hardware constraints: embedded systems, scheduling, heterogeneous compute and distributed execution.
 
-## Work and interests
+## Work
 
-**Embedded systems.** Falcon Eye brought together over 40 GB of terrain data, an STM32H745 and a 30 FPS offline display. I experimented with spatial indexing, compression, flash storage and parallel tile decompression.
+**Apple, iOS Keyboard Infrastructure** — On-device context processing and task scheduling in Swift and Objective-C.
 
-**Real-time systems.** Work on the iOS keyboard at Apple got me thinking about when to cancel work that is no longer useful.
+**Falcon Eye** — Terrain compression and tile loading for an offline synthetic-vision system: 40+ GB of terrain data and a 30 FPS display on an STM32H745.
 
-**Heterogeneous compute.** Matrix multiplication is the same math on an Arm CPU and an NVIDIA GPU, but memory layouts, tile sizes and data-movement costs differ.
+**Daemon** — A robotic execution engine on Raspberry Pi 4B that discovers hardware capabilities and translates plans into dependency-ordered commands.
 
-**Distributed systems.** ShardWise's Rust dependency scheduler is implemented; replication and recovery are still in progress.
+## Projects & research
+
+[**ShardWise**](https://github.com/VedPanse/shardwise) — Distributed execution in Rust. DAG validation and dependency scheduling are implemented; replication and recovery are in progress.
+
+[**DeepTrace**](https://github.com/VedPanse/DeepTrace) — Research on history selection for AI code security reviews.
+
+[**SimWorld**](https://github.com/VedPanse/SimWorld-Verification) — Navigation research using trajectory-based loop detection, reward shaping and replanning.
+
+[**Javelin**](https://github.com/VedPanse/javelin-lang) — A domain-specific language for GUI generation in Python.
 
 I also enjoy mathematics, competitive programming and numerical linear algebra.
+
+[Website](https://vedpanse.com) · [Contact](https://vedpanse.com#contact)

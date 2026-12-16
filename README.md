@@ -1,49 +1,24 @@
-```
-██    ██ ███████ ██████      ██████   █████  ███    ██ ███████ ███████ 
-██    ██ ██      ██   ██     ██   ██ ██   ██ ████   ██ ██      ██      
-██    ██ █████   ██   ██     ██████  ███████ ██ ██  ██ ███████ █████   
- ██  ██  ██      ██   ██     ██      ██   ██ ██  ██ ██      ██ ██      
-  ████   ███████ ██████      ██      ██   ██ ██   ████ ███████ ███████ 
-                                                                                                                                           
-```
-Hi, I'm **Ved Panse** — I build systems that learn, reason, and understand.
-Not just "models", not just "software" — but hybrid intelligence.
+# Ved Panse
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
+Mathematics–Computer Science and Data Science @ UC San Diego.
 
----------------------------------------------------------------------------
+I work on getting heavy computation to run within tight memory, latency and hardware constraints. Lately, that has meant embedded systems, runtimes, scheduling and distributed execution.
 
-## About Me
+## Work
 
-I work on compilers, program representations (IR/AST), and machine learning systems.
+- **Apple (iOS Keyboard Infrastructure)** — On-device context processing and task scheduling in Swift and Objective-C.
+- **Falcon Eye** — Built a terrain compression and tile-loading pipeline for an offline synthetic-vision system: 40+ GB of terrain data rendered at 30 FPS on an STM32H745 microcontroller.
+- **Daemon** — Built a robotic execution engine on a Raspberry Pi 4B that discovers hardware capabilities and translates plans into dependency-ordered commands.
 
-Interested in symbolic + neural reasoning, code understanding, and developer tooling.
+## Projects & research
 
----
+- [**ShardWise**](https://github.com/VedPanse/shardwise) — Distributed execution in Rust. Implemented DAG validation and dependency scheduling; working toward replicated metadata and fault-tolerant task recovery.
+- [**DeepTrace**](https://github.com/VedPanse/DeepTrace) — Research on history selection for AI code security reviews. In a 36-case evaluation, providing unfiltered history increased correct verdicts from 20/36 to 26/36.
+- [**SimWorld**](https://github.com/VedPanse/SimWorld-Verification) — Navigation research using trajectory-based loop detection, reward shaping and replanning.
+- [**Javelin**](https://github.com/VedPanse/javelin-lang) — A domain-specific language for GUI generation in Python.
 
-## Interests
+## Other things I do
 
-- Compilers and language tooling  
-- Symbolic + neural hybrid systems  
-- Multi-modal ML (vision, structured data, code)  
-- Intelligent developer tools  
-- 3D perception and real-time systems  
+Competitive programming (7th/60, ICPC SoCal 2026) and mathematics (2nd, UCSD Integration Bee).
 
----
-
-## Tech Stack
-
-**Languages:** Rust, C++, Kotlin, Swift, Go, Python, TypeScript  
-**ML:** PyTorch, JAX, transformers  
-**Systems:** LLVM, IR design, static and dynamic analysis  
-
----
-
-## Contact
-
-https://vedpanse.com#contact
+[vedpanse.com](https://vedpanse.com) · [Contact](https://vedpanse.com#contact)

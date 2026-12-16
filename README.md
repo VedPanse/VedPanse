@@ -1,6 +1,6 @@
-![Ved Panse — rotating ASCII cube](ascii-cube.svg)
+Ved Panse
 
-# Ved Panse
+![Rotating ASCII cube](rotating-cube.svg)
 
 I work on systems under tight memory, latency and hardware constraints: embedded systems, scheduling, heterogeneous compute and distributed execution.
 

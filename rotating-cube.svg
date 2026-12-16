@@ -1,0 +1,1475 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="220" viewBox="500 50 350 220" role="img" aria-label="Rotating ASCII cube">
+<style>text { fill: #777777; }</style>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">             +++++++++++++++++++++</tspan>
+<tspan x="515" y="116.5">          +++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">       +++++++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="148.0">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="158.5">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">         ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">         ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">         ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">          ;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">          ;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">           ;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">           ;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">            @+++++++++++++++++++++</tspan>
+<tspan x="515" y="116.5">          @++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">         @++++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">         @;;+++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">         @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="158.5">         @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">          @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">          @;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">          @;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">          @;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">           @;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">           @;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">           @;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">            @++++++++++++++++++++</tspan>
+<tspan x="515" y="116.5">           @+++++++++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">           @++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">           @++++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="158.5">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">           @;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">           @;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">            @;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">            @;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">            @;;;;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">            @++++</tspan>
+<tspan x="515" y="106.0">            @++++++++++++++++++++</tspan>
+<tspan x="515" y="116.5">            @@++++++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">            @@++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">            @@+++++++++++++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">            @@;;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="158.5">            @@;;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">            @@;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">            @@;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">            @@;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">            @@;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">            @@;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">            @@;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">            @;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">            @;;;;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">            @++++++++</tspan>
+<tspan x="515" y="106.0">            @@++++++++++++++++++</tspan>
+<tspan x="515" y="116.5">           @@@@++++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">           @@@@@+++++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">           @@@@@@+++++++++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">           @@@@@@;;;;;;;;;;;;;++++++++++++++</tspan>
+<tspan x="515" y="158.5">           @@@@@;;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">           @@@@@;;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">           @@@@@;;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">           @@@@@;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">           @@@@;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">           @@@@;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">            @@@;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">            @@;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">             @;;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">           @@@++++++++</tspan>
+<tspan x="515" y="106.0">           @@@@+++++++++++++++++</tspan>
+<tspan x="515" y="116.5">           @@@@@@++++++++++++++++++</tspan>
+<tspan x="515" y="127.0">           @@@@@@@++++++++++++++++++++</tspan>
+<tspan x="515" y="137.5">          @@@@@@@@@@+++++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">          @@@@@@@@@@;;++++++++++++++++++++++</tspan>
+<tspan x="515" y="158.5">          @@@@@@@@@;;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">          @@@@@@@@@;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">         @@@@@@@@@;;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">          @@@@@@@@;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">          @@@@@@@;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">           @@@@@@;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">           @@@@@;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">            @@@;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">             @@;;;;;;;;;</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">            @+</tspan>
+<tspan x="515" y="95.5">           @@@@++++++++</tspan>
+<tspan x="515" y="106.0">           @@@@@@++++++++++++++</tspan>
+<tspan x="515" y="116.5">           @@@@@@@@+++++++++++++++</tspan>
+<tspan x="515" y="127.0">          @@@@@@@@@@+++++++++++++++++</tspan>
+<tspan x="515" y="137.5">          @@@@@@@@@@@@+++++++++++++++++++</tspan>
+<tspan x="515" y="148.0">         @@@@@@@@@@@@@@+++++++++++++++++++++</tspan>
+<tspan x="515" y="158.5">         @@@@@@@@@@@@@;;;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="169.0">         @@@@@@@@@@@@@;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">        @@@@@@@@@@@@@;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">         @@@@@@@@@@@;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">         @@@@@@@@@@;;;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">          @@@@@@@@@;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">            @@@@@;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">             @@@;;;;;;;;</tspan>
+<tspan x="515" y="263.5">              @;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="0.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">            @@++</tspan>
+<tspan x="515" y="95.5">           @@@@@++++++++</tspan>
+<tspan x="515" y="106.0">           @@@@@@@++++++++++++</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@+++++++++++++</tspan>
+<tspan x="515" y="127.0">          @@@@@@@@@@@@@++++++++++++++</tspan>
+<tspan x="515" y="137.5">         @@@@@@@@@@@@@@@@+++++++++++++++</tspan>
+<tspan x="515" y="148.0">         @@@@@@@@@@@@@@@@@+++++++++++++++++</tspan>
+<tspan x="515" y="158.5">        @@@@@@@@@@@@@@@@@;;;;;;;;;;;;;;+++++</tspan>
+<tspan x="515" y="169.0">        @@@@@@@@@@@@@@@@;;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">       @@@@@@@@@@@@@@@@@;;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">        @@@@@@@@@@@@@@@;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">         @@@@@@@@@@@@@;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">          @@@@@@@@@@@;;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">             @@@@@;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">              @@@;;;;;;;</tspan>
+<tspan x="515" y="263.5">               @;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">            @@@+++</tspan>
+<tspan x="515" y="95.5">           @@@@@@@++++++</tspan>
+<tspan x="515" y="106.0">           @@@@@@@@@++++++++++</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@@@+++++++++++</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@+++++++++++</tspan>
+<tspan x="515" y="137.5">         @@@@@@@@@@@@@@@@@@++++++++++++</tspan>
+<tspan x="515" y="148.0">        @@@@@@@@@@@@@@@@@@@@@+++++++++++++</tspan>
+<tspan x="515" y="158.5">       @@@@@@@@@@@@@@@@@@@@@@;;;;;+++++++++</tspan>
+<tspan x="515" y="169.0">       @@@@@@@@@@@@@@@@@@@@;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">      @@@@@@@@@@@@@@@@@@@@;;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">       @@@@@@@@@@@@@@@@@@;;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">        @@@@@@@@@@@@@@@@;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@@@;;;;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@@;;;;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">             @@@@@@;;;;;;;;;;;</tspan>
+<tspan x="515" y="253.0">              @@@@;;;;;;</tspan>
+<tspan x="515" y="263.5">               @@;;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">             @@@@++</tspan>
+<tspan x="515" y="95.5">            @@@@@@@+++++</tspan>
+<tspan x="515" y="106.0">           @@@@@@@@@@@+++++++</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@@@@@++++++++</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@@@++++++++</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@+++++++++</tspan>
+<tspan x="515" y="148.0">       @@@@@@@@@@@@@@@@@@@@@@@@@+++++++++</tspan>
+<tspan x="515" y="158.5">       @@@@@@@@@@@@@@@@@@@@@@@@@+++++++++++</tspan>
+<tspan x="515" y="169.0">      @@@@@@@@@@@@@@@@@@@@@@@@;;;;;;;;;;;;</tspan>
+<tspan x="515" y="179.5">     @@@@@@@@@@@@@@@@@@@@@@@@;;;;;;;;;;;</tspan>
+<tspan x="515" y="190.0">      @@@@@@@@@@@@@@@@@@@@@@;;;;;;;;;;</tspan>
+<tspan x="515" y="200.5">        @@@@@@@@@@@@@@@@@@;;;;;;;;;;;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@;;;;;;;;;;</tspan>
+<tspan x="515" y="221.5">          @@@@@@@@@@@@@@;;;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@@@@;;;;;;;;;;</tspan>
+<tspan x="515" y="242.5">             @@@@@@@@;;;;;;;;</tspan>
+<tspan x="515" y="253.0">              @@@@@;;;;;</tspan>
+<tspan x="515" y="263.5">                @@;;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">              @+</tspan>
+<tspan x="515" y="85.0">             @@@@@++</tspan>
+<tspan x="515" y="95.5">            @@@@@@@@@+++</tspan>
+<tspan x="515" y="106.0">           @@@@@@@@@@@@@++++</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@@@@@@@+++++</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@@@@@+++++</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@++++++</tspan>
+<tspan x="515" y="148.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@++++++</tspan>
+<tspan x="515" y="158.5">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@+++++++</tspan>
+<tspan x="515" y="169.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@;;;;;;;;</tspan>
+<tspan x="515" y="179.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@;;;;;;;;</tspan>
+<tspan x="515" y="190.0">      @@@@@@@@@@@@@@@@@@@@@@@@;;;;;;;;</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@;;;;;;;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@@@;;;;;;;</tspan>
+<tspan x="515" y="221.5">          @@@@@@@@@@@@@@@;;;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@@@@@@;;;;;;;</tspan>
+<tspan x="515" y="242.5">             @@@@@@@@@;;;;;;</tspan>
+<tspan x="515" y="253.0">               @@@@@@;;;</tspan>
+<tspan x="515" y="263.5">                @@@;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">               @@</tspan>
+<tspan x="515" y="85.0">              @@@@@@+</tspan>
+<tspan x="515" y="95.5">             @@@@@@@@@++</tspan>
+<tspan x="515" y="106.0">           @@@@@@@@@@@@@@+++</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@@@@@@@@@++</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@@@@@@+++</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@@@+++</tspan>
+<tspan x="515" y="148.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@+++</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@++++</tspan>
+<tspan x="515" y="169.0">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@;;;;;</tspan>
+<tspan x="515" y="179.5">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@;;;;;</tspan>
+<tspan x="515" y="190.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@;;;;</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@@@;;;;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@@@@@;;;;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@@@@@@@@;;;;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@@@@@@@;;;;;</tspan>
+<tspan x="515" y="242.5">              @@@@@@@@@@;;;</tspan>
+<tspan x="515" y="253.0">               @@@@@@@;;</tspan>
+<tspan x="515" y="263.5">                 @@@;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                @@@</tspan>
+<tspan x="515" y="85.0">              @@@@@@@+</tspan>
+<tspan x="515" y="95.5">             @@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">            @@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">          @@@@@@@@@@@@@@@@@@@+</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</tspan>
+<tspan x="515" y="169.0">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@;;</tspan>
+<tspan x="515" y="179.5">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="190.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@;;</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@@@@@@@@@@;;</tspan>
+<tspan x="515" y="232.0">            @@@@@@@@@@@@@@@;;</tspan>
+<tspan x="515" y="242.5">              @@@@@@@@@@@;</tspan>
+<tspan x="515" y="253.0">                @@@@@@@;</tspan>
+<tspan x="515" y="263.5">                  @@@;</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                 @@@</tspan>
+<tspan x="515" y="85.0">               @@@@@@@@</tspan>
+<tspan x="515" y="95.5">              @@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">            @@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">           @@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">         @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="232.0">             @@@@@@@@@@@@@@@;</tspan>
+<tspan x="515" y="242.5">               @@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                 @@@@@@@@</tspan>
+<tspan x="515" y="263.5">                   @@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                  @@@@</tspan>
+<tspan x="515" y="85.0">                @@@@@@@@@</tspan>
+<tspan x="515" y="95.5">               @@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">             @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">           @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">          @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">         @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">           @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">             @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                @@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                  @@@@@@@@</tspan>
+<tspan x="515" y="263.5">                    @@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="1.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                   @@@@@</tspan>
+<tspan x="515" y="85.0">                 @@@@@@@@@</tspan>
+<tspan x="515" y="95.5">                @@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">              @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">            @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">          @@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">          @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">            @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">              @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                @@@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                   @@@@@@@@</tspan>
+<tspan x="515" y="263.5">                     @@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                    @@@@@</tspan>
+<tspan x="515" y="85.0">                  @@@@@@@@@</tspan>
+<tspan x="515" y="95.5">                 @@@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">               @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">             @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">           @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">           @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">             @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">               @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                 @@@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                    @@@@@@@@@</tspan>
+<tspan x="515" y="263.5">                      @@@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                      @@@@</tspan>
+<tspan x="515" y="85.0">                    @@@@@@@@</tspan>
+<tspan x="515" y="95.5">                  @@@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">              @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">            @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">           @@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">              @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                   @@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                     @@@@@@@@@</tspan>
+<tspan x="515" y="263.5">                       @@@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                       @@@@</tspan>
+<tspan x="515" y="85.0">                     @@@@@@@@</tspan>
+<tspan x="515" y="95.5">                   @@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                 @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">               @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">             @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">            @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">               @@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                 @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                    @@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                      @@@@@@@@@</tspan>
+<tspan x="515" y="263.5">                         @@@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                        @@@@</tspan>
+<tspan x="515" y="85.0">                      @@@@@@@@</tspan>
+<tspan x="515" y="95.5">                    @@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                  ~@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">                ~@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">              ~@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">            ~@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">             @@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">                @@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                   @@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                     @@@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                        @@@@@@@@</tspan>
+<tspan x="515" y="263.5">                           @@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                         ~@@@</tspan>
+<tspan x="515" y="85.0">                       ~@@@@@@@</tspan>
+<tspan x="515" y="95.5">                     ~@@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                  ~~@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">                ~~@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">               ~@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">             ~@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">           ~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">         ~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">       ~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">       #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">         #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">            @@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">               @@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">                 #@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                    @@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       @@@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                         #@@@@@@@</tspan>
+<tspan x="515" y="263.5">                            @@@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                          ~@@@</tspan>
+<tspan x="515" y="85.0">                       ~~@@@@@@@</tspan>
+<tspan x="515" y="95.5">                    ~~~@@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                 ~~~~~@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">               ~~~~~@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">              ~~~~@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">            ~~~~@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">          ~~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">        ~~~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">      ~~~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">      ####@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">        ###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">           ###@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">              ###@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">                 ##@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                   ###@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       ##@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                          #@@@@@@</tspan>
+<tspan x="515" y="263.5">                              @@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                           ~@@@</tspan>
+<tspan x="515" y="85.0">                       ~~~@@@@@@</tspan>
+<tspan x="515" y="95.5">                   ~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="106.0">                ~~~~~~~@@@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">               ~~~~~~~@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">             ~~~~~~~@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">           ~~~~~~~@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">         ~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">       ~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">      ~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">     #######@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">       ######@@@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">          ######@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">             #####@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">                #####@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                   ####@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       ###@@@@@@@@@</tspan>
+<tspan x="515" y="253.0">                           ##@@@@@</tspan>
+<tspan x="515" y="263.5">                               #@</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="2.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                           ~~@@</tspan>
+<tspan x="515" y="85.0">                       ~~~~~@@@@@</tspan>
+<tspan x="515" y="95.5">                  ~~~~~~~~@@@@@@@@</tspan>
+<tspan x="515" y="106.0">               ~~~~~~~~~~@@@@@@@@@@</tspan>
+<tspan x="515" y="116.5">              ~~~~~~~~~@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">            ~~~~~~~~~~@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">          ~~~~~~~~~~~@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">         ~~~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">       ~~~~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">    ###########@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">      #########@@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">         #########@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">            ########@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">               ########@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                  #######@@@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       #####@@@@@@@</tspan>
+<tspan x="515" y="253.0">                            ##@@@@</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                            ~~@@</tspan>
+<tspan x="515" y="85.0">                       ~~~~~~@@@@</tspan>
+<tspan x="515" y="95.5">                 ~~~~~~~~~~~@@@@@@</tspan>
+<tspan x="515" y="106.0">              ~~~~~~~~~~~~~@@@@@@@@</tspan>
+<tspan x="515" y="116.5">             ~~~~~~~~~~~~@@@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">           ~~~~~~~~~~~~~@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">          ~~~~~~~~~~~~~@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">        ~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">    #########~~~~~@@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">     #############@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">        ############@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">           ###########@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">              ###########@@@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                 ##########@@@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       ######@@@@@@@</tspan>
+<tspan x="515" y="253.0">                             ###@@@</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                              ~@</tspan>
+<tspan x="515" y="85.0">                       ~~~~~~~@@@</tspan>
+<tspan x="515" y="95.5">                ~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="106.0">             ~~~~~~~~~~~~~~~@@@@@@@</tspan>
+<tspan x="515" y="116.5">            ~~~~~~~~~~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="127.0">          ~~~~~~~~~~~~~~~~@@@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">         ~~~~~~~~~~~~~~~~@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">        ~~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   #####~~~~~~~~~~~~~~@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">    #################@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">       ###############@@@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">          ##############@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">              #############@@@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                 ############@@@@@@@</tspan>
+<tspan x="515" y="242.5">                       ########@@@@@</tspan>
+<tspan x="515" y="253.0">                               ##@@</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                               ~@</tspan>
+<tspan x="515" y="85.0">                       ~~~~~~~~@@@</tspan>
+<tspan x="515" y="95.5">              ~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="106.0">            ~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="116.5">           ~~~~~~~~~~~~~~~~~~@@@@@@@</tspan>
+<tspan x="515" y="127.0">          ~~~~~~~~~~~~~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="137.5">        ~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@</tspan>
+<tspan x="515" y="148.0">       ~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">   ~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">   #####################@@@@@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">      ###################@@@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">          #################@@@@@@@@@@</tspan>
+<tspan x="515" y="221.5">             ###############@@@@@@@@</tspan>
+<tspan x="515" y="232.0">                ##############@@@@@@</tspan>
+<tspan x="515" y="242.5">                        ########@@@@</tspan>
+<tspan x="515" y="253.0">                                 #@</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                       ~~~~~~~~~@@</tspan>
+<tspan x="515" y="95.5">             ~~~~~~~~~~~~~~~~~~~@@@</tspan>
+<tspan x="515" y="106.0">            ~~~~~~~~~~~~~~~~~~~@@@@</tspan>
+<tspan x="515" y="116.5">           ~~~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="127.0">         ~~~~~~~~~~~~~~~~~~~~~@@@@@@</tspan>
+<tspan x="515" y="137.5">        ~~~~~~~~~~~~~~~~~~~~~~@@@@@@@</tspan>
+<tspan x="515" y="148.0">       ~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="179.5">    ~~~~~~~~~~~~~~~~~~~~~~~~@@@@@@@@@</tspan>
+<tspan x="515" y="190.0">   ######################~~@@@@@@@@@@</tspan>
+<tspan x="515" y="200.5">      #####################@@@@@@@@@@</tspan>
+<tspan x="515" y="211.0">         ####################@@@@@@@</tspan>
+<tspan x="515" y="221.5">            ##################@@@@@@</tspan>
+<tspan x="515" y="232.0">               #################@@@@</tspan>
+<tspan x="515" y="242.5">                         ########@@@</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                       ~~~~~~~~~~@</tspan>
+<tspan x="515" y="95.5">            ~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="106.0">           ~~~~~~~~~~~~~~~~~~~~~@@@</tspan>
+<tspan x="515" y="116.5">          ~~~~~~~~~~~~~~~~~~~~~~@@@</tspan>
+<tspan x="515" y="127.0">         ~~~~~~~~~~~~~~~~~~~~~~~@@@@</tspan>
+<tspan x="515" y="137.5">        ~~~~~~~~~~~~~~~~~~~~~~~~@@@@</tspan>
+<tspan x="515" y="148.0">       ~~~~~~~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="169.0">     ~~~~~~~~~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="179.5">    ~~~~~~~~~~~~~~~~~~~~~~~~~~~@@@@@</tspan>
+<tspan x="515" y="190.0">   ##############~~~~~~~~~~~~~@@@@@@</tspan>
+<tspan x="515" y="200.5">     #########################@@@@@@</tspan>
+<tspan x="515" y="211.0">        #######################@@@@@</tspan>
+<tspan x="515" y="221.5">            ####################@@@@</tspan>
+<tspan x="515" y="232.0">               ##################@@</tspan>
+<tspan x="515" y="242.5">                          ########@</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                      ~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="95.5">           ~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="106.0">           ~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="116.5">          ~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="127.0">         ~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="137.5">        ~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="148.0">       ~~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="158.5">      ~~~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="169.0">      ~~~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="179.5">     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="190.0">    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@@</tspan>
+<tspan x="515" y="200.5">    #############################@@</tspan>
+<tspan x="515" y="211.0">       ##########################@@</tspan>
+<tspan x="515" y="221.5">           ######################@@</tspan>
+<tspan x="515" y="232.0">              ####################@</tspan>
+<tspan x="515" y="242.5">                              ####@</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                      ~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="95.5">           ~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="106.0">          ~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="116.5">          ~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="127.0">         ~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="137.5">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="148.0">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="158.5">       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="169.0">      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="179.5">      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="190.0">     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="200.5">     ##############################@</tspan>
+<tspan x="515" y="211.0">       ############################@</tspan>
+<tspan x="515" y="221.5">          #########################@</tspan>
+<tspan x="515" y="232.0">              ####################@</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="3.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                    ~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="95.5">           ~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="106.0">          ~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="116.5">          ~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="127.0">         ~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="137.5">         ~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="148.0">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="158.5">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="169.0">       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="179.5">       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="190.0">      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="200.5">      #############################~~@</tspan>
+<tspan x="515" y="211.0">       ##############################@</tspan>
+<tspan x="515" y="221.5">          ##########################@</tspan>
+<tspan x="515" y="232.0">             #####################@</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">           ~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="95.5">           ~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="106.0">          ~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="116.5">          ~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="127.0">          ~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="137.5">         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="148.0">         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="158.5">         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="169.0">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="179.5">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="190.0">        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="200.5">       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~@</tspan>
+<tspan x="515" y="211.0">       ################################@</tspan>
+<tspan x="515" y="221.5">          ##########################@</tspan>
+<tspan x="515" y="232.0">             ####################@</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">           $~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="95.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">           $~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">          $~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">          $~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">          $~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">          $~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">          $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">         $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">         $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">         $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">         $###############################</tspan>
+<tspan x="515" y="221.5">          $###########################</tspan>
+<tspan x="515" y="232.0">            $####################</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">            $~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="95.5">            $~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">            $~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">           $~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">           $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">           $##############################</tspan>
+<tspan x="515" y="221.5">           $##########################</tspan>
+<tspan x="515" y="232.0">            $#################</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">            $$~~~~~~~~~~~</tspan>
+<tspan x="515" y="95.5">            $$~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">            $$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">            $$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">            $$~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">            $$~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">            $$~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">            $$~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">            $~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">            $$~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">            $$~~~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">            $$~~~~~~~~~~~#################</tspan>
+<tspan x="515" y="221.5">            $$#######################</tspan>
+<tspan x="515" y="232.0">            $###########</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">             $$~~~~~~~~~~~</tspan>
+<tspan x="515" y="95.5">             $$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">            $$$~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">           $$$$~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">           $$$$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">           $$$$$~~~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">           $$$$$~~~~~~~~~~~~~~~###########</tspan>
+<tspan x="515" y="221.5">           $$$$$####################</tspan>
+<tspan x="515" y="232.0">           $$$$######</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">              $$~~~~~~~~~~</tspan>
+<tspan x="515" y="95.5">             $$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">           $$$$$$~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">          $$$$$$$~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">          $$$$$$$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">          $$$$$$$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">          $$$$$$$$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">          $$$$$$$$~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">          $$$$$$$$~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">          $$$$$$$$~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">          $$$$$$$$~~~~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">          $$$$$$$$$~~~~~~~~~~~~~~~########</tspan>
+<tspan x="515" y="221.5">           $$$$$$$$################</tspan>
+<tspan x="515" y="232.0">           $$$$$$$$#</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                 $</tspan>
+<tspan x="515" y="85.0">               $$$~~~~~~~~</tspan>
+<tspan x="515" y="95.5">              $$$$~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$$~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">           $$$$$$$$~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">         $$$$$$$$$$~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">         $$$$$$$$$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">         $$$$$$$$$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">         $$$$$$$$$$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">         $$$$$$$$$$$~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">         $$$$$$$$$$$~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">          $$$$$$$$$$~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">          $$$$$$$$$$$~~~~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">          $$$$$$$$$$$~~~~~~~~~~~~~~~######</tspan>
+<tspan x="515" y="221.5">          $$$$$$$$$$$~~~~###########</tspan>
+<tspan x="515" y="232.0">          $$$$$$$$$$$####</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="4.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                  $~</tspan>
+<tspan x="515" y="85.0">                $$$$~~~~~~~</tspan>
+<tspan x="515" y="95.5">              $$$$$$~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$$$$~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">          $$$$$$$$$$$~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">        $$$$$$$$$$$$$~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">        $$$$$$$$$$$$$~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">        $$$$$$$$$$$$$$~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">        $$$$$$$$$$$$$$~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">         $$$$$$$$$$$$$~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">         $$$$$$$$$$$$$~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">         $$$$$$$$$$$$$$~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">         $$$$$$$$$$$$$$~~~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">         $$$$$$$$$$$$$$~~~~~~~~~~~~~~####</tspan>
+<tspan x="515" y="221.5">         $$$$$$$$$$$$$$$~~~~#########</tspan>
+<tspan x="515" y="232.0">          $$$$$$$$$$$$$$####</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                    $~</tspan>
+<tspan x="515" y="85.0">                 $$$$$~~~~~</tspan>
+<tspan x="515" y="95.5">               $$$$$$$~~~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">         $$$$$$$$$$$$$$~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">       $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">       $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">        $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">        $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">        $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">        $$$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">        $$$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">         $$$$$$$$$$$$$$$$~~~~~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">         $$$$$$$$$$$$$$$$$~~~~~~~~~~~####</tspan>
+<tspan x="515" y="221.5">         $$$$$$$$$$$$$$$$$~~~~~######</tspan>
+<tspan x="515" y="232.0">         $$$$$$$$$$$$$$$$$#####</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                      $$</tspan>
+<tspan x="515" y="85.0">                   $$$$$~~~~</tspan>
+<tspan x="515" y="95.5">                $$$$$$$$~~~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$$$$$$$$$~~~~~~~~~~~</tspan>
+<tspan x="515" y="116.5">         $$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">       $$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">       $$$$$$$$$$$$$$$$$$$~~~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">       $$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">        $$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">        $$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$~~~~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$~~~~~~~~~###</tspan>
+<tspan x="515" y="221.5">         $$$$$$$$$$$$$$$$$$$~~~~#####</tspan>
+<tspan x="515" y="232.0">         $$$$$$$$$$$$$$$$$$$$###</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5">                         $</tspan>
+<tspan x="515" y="85.0">                    $$$$$$~~~</tspan>
+<tspan x="515" y="95.5">                $$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="106.0">            $$$$$$$$$$$$$$$~~~~~~~~</tspan>
+<tspan x="515" y="116.5">        $$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="127.0">      $$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="137.5">      $$$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="148.0">       $$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$$$~~~~~~~~~~</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="179.5">       $$$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="190.0">        $$$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$$$~~~~~~~~~</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$$$~~~~~~~##</tspan>
+<tspan x="515" y="221.5">        $$$$$$$$$$$$$$$$$$$$$$~~~~###</tspan>
+<tspan x="515" y="232.0">         $$$$$$$$$$$$$$$$$$$$$$###</tspan>
+<tspan x="515" y="242.5"> </tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                      $$$$$$~~</tspan>
+<tspan x="515" y="95.5">                 $$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="106.0">           $$$$$$$$$$$$$$$$$$~~~~~</tspan>
+<tspan x="515" y="116.5">      $$$$$$$$$$$$$$$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="127.0">      $$$$$$$$$$$$$$$$$$$$$$$~~~~~~~</tspan>
+<tspan x="515" y="137.5">      $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="148.0">      $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$$$$$~~~~~~~</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="179.5">       $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~~</tspan>
+<tspan x="515" y="190.0">       $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~~</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$$$$$~~~~~~</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$$$$$~~~~~#</tspan>
+<tspan x="515" y="221.5">        $$$$$$$$$$$$$$$$$$$$$$$$$~~##</tspan>
+<tspan x="515" y="232.0">        $$$$$$$$$$$$$$$$$$$$$$$$$##</tspan>
+<tspan x="515" y="242.5">         $$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                        $$$$$$~</tspan>
+<tspan x="515" y="95.5">                  $$$$$$$$$$$$~~</tspan>
+<tspan x="515" y="106.0">           $$$$$$$$$$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="116.5">      $$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="127.0">      $$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="137.5">      $$$$$$$$$$$$$$$$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="148.0">      $$$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="179.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="190.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$~~~~</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$~~~</tspan>
+<tspan x="515" y="221.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$~##</tspan>
+<tspan x="515" y="232.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$#</tspan>
+<tspan x="515" y="242.5">         $$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                          $$$$$$</tspan>
+<tspan x="515" y="95.5">                  $$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="106.0">          $$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">      $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="127.0">      $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="137.5">      $$$$$$$$$$$$$$$$$$$$$$$$$$$~~</tspan>
+<tspan x="515" y="148.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="179.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="190.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$~</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">         $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                             $$$$$</tspan>
+<tspan x="515" y="95.5">                  $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">      $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">      $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">         $$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="5.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0">                                $$$</tspan>
+<tspan x="515" y="95.5">                   $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">          $$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                    $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">           $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0"> </tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                    $$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">        $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">            $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">            $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">            $$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                     $$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">            $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">            $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">            $$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">             $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">             $$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">             $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">             $$$$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                      $$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">           $$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">           $$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">           ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">           ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">           ;$$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">            ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">            ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">            ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">            ;;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">             ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">             ;$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">              $$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">              ;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">               $$$$$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                       $$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="106.0">           +$$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          ++;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">          ;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">          ;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">          ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">          ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">           ;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">           ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">           ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">            ;;;$$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">            ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">            ;;;;$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">             ;;;$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">               ;;$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">                ;$$$$$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5">                             $$$$$$$$$</tspan>
+<tspan x="515" y="106.0">            ++$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          ++;;$$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">         +;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">         ;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">         ;;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">         ;;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">          ;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">          ;;;;;;;$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">           ;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">           ;;;;;;$$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">           ;;;;;;;$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">            ;;;;;;$$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">             ;;;;;$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">               ;;;$$$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">                 ;;$$$$$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">             +++$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          +++;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">        ++;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">        ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">        ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">         ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">         ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">         ;;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">          ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">          ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">           ;;;;;;;;;$$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">           ;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">            ;;;;;;;;$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">               ;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="253.0">                  ;;;$$$$$$</tspan>
+<tspan x="515" y="263.5">                     $</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="6.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">               +++$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          +++++;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">       +++;;;;;;;;;$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">       ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">        ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">        ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">        ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">         ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">         ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">          ;;;;;;;;;;;$$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">          ;;;;;;;;;;;;$$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">          ;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">           ;;;;;;;;;;;$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">               ;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="253.0">                   ;;;;$$$$$</tspan>
+<tspan x="515" y="263.5">                       $$</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.000s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                +++++$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          ++++++;;;;;$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">      ++++;;;;;;;;;;;$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">      ;;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">       ;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">       ;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">        ;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">        ;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">         ;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">         ;;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">          ;;;;;;;;;;;;;;$$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">          ;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="242.5">               ;;;;;;;;;;$$$$$$$</tspan>
+<tspan x="515" y="253.0">                    ;;;;;$$$$$</tspan>
+<tspan x="515" y="263.5">                         ;$</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.125s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                   ++++$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">          +++++++++;;;;$$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">      ++++;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">      ;;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">      ;;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">       ;;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">        ;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">         ;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;$$$$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">          ;;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="242.5">              ;;;;;;;;;;;;;$$$$$$</tspan>
+<tspan x="515" y="253.0">                    ;;;;;;;$$$$</tspan>
+<tspan x="515" y="263.5">                           ;$</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.250s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                      ++++$$$$$$$$$$$</tspan>
+<tspan x="515" y="116.5">           +++++++++++;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="127.0">     ++++++;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">     ;;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="148.0">      ;;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="158.5">      ;;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="179.5">       ;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="200.5">        ;;;;;;;;;;;;;;;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;$$$$$$$$$$</tspan>
+<tspan x="515" y="221.5">         ;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;$$$$$$</tspan>
+<tspan x="515" y="242.5">             ;;;;;;;;;;;;;;;;$$$$</tspan>
+<tspan x="515" y="253.0">                     ;;;;;;;;$$$</tspan>
+<tspan x="515" y="263.5">                             $</tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.375s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                           +$$$$$$$$</tspan>
+<tspan x="515" y="116.5">            ++++++++++++++++$$$$$$$$</tspan>
+<tspan x="515" y="127.0">     ++++++++;;;;;;;;;;;;;;;$$$$$$$$$</tspan>
+<tspan x="515" y="137.5">     ;;;;;;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="148.0">      ;;;;;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="158.5">      ;;;;;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="179.5">       ;;;;;;;;;;;;;;;;;;;;;;$$$$$$$$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;;;;;;$$$$$$$</tspan>
+<tspan x="515" y="200.5">        ;;;;;;;;;;;;;;;;;;;;;;$$$$$$$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;;;$$$$$$$</tspan>
+<tspan x="515" y="221.5">         ;;;;;;;;;;;;;;;;;;;;;$$$$$$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="242.5">           ;;;;;;;;;;;;;;;;;;;;$$$</tspan>
+<tspan x="515" y="253.0">                     ;;;;;;;;;;$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.500s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                          ++++++$$$$</tspan>
+<tspan x="515" y="116.5">           ++++++++++++++++++++$$$$$</tspan>
+<tspan x="515" y="127.0">     +++++++++++;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="137.5">     ;;;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="148.0">     ;;;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="158.5">      ;;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="169.0">      ;;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="179.5">       ;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="190.0">       ;;;;;;;;;;;;;;;;;;;;;;;;$$$$$</tspan>
+<tspan x="515" y="200.5">        ;;;;;;;;;;;;;;;;;;;;;;;;$$$$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;;;;;$$$$</tspan>
+<tspan x="515" y="221.5">         ;;;;;;;;;;;;;;;;;;;;;;;$$$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;;;;$$$</tspan>
+<tspan x="515" y="242.5">          ;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="253.0">                     ;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.625s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                       +++++++++++$</tspan>
+<tspan x="515" y="116.5">          +++++++++++++++++++++++$$</tspan>
+<tspan x="515" y="127.0">     +++++++++++++++++;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="137.5">     ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="148.0">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="158.5">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="179.5">       ;;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="200.5">        ;;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="221.5">         ;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="232.0">         ;;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="242.5">          ;;;;;;;;;;;;;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="253.0">                      ;;;;;;;;;;;$$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.750s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">                 +++++++++++++++++$</tspan>
+<tspan x="515" y="116.5">         ++++++++++++++++++++++++++$</tspan>
+<tspan x="515" y="127.0">     ++++++++++++++++++++++++++++++$</tspan>
+<tspan x="515" y="137.5">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="148.0">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="158.5">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="179.5">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="200.5">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="221.5">         ;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="242.5">          ;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="253.0">                     ;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+<g visibility="hidden"><animate attributeName="visibility" values="visible;hidden;hidden" keyTimes="0;0.015625;1" calcMode="discrete" dur="8s" begin="7.875s" repeatCount="indefinite"/>
+<text xml:space="preserve" font-family="monospace" font-size="12" fill="#80dfbd">
+<tspan x="515" y="64.0"> </tspan>
+<tspan x="515" y="74.5"> </tspan>
+<tspan x="515" y="85.0"> </tspan>
+<tspan x="515" y="95.5"> </tspan>
+<tspan x="515" y="106.0">              ++++++++++++++++++++$</tspan>
+<tspan x="515" y="116.5">         +++++++++++++++++++++++++++$</tspan>
+<tspan x="515" y="127.0">      +++++++++++++++++++++++++++++++$</tspan>
+<tspan x="515" y="137.5">      ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="148.0">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="158.5">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="169.0">       ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="179.5">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="190.0">        ;;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="200.5">         ;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="211.0">         ;;;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="221.5">          ;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="232.0">          ;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="242.5">          ;;;;;;;;;;;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="253.0">                    ;;;;;;;;;;;;;;;$</tspan>
+<tspan x="515" y="263.5"> </tspan>
+</text></g>
+</svg>

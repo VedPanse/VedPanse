@@ -1,7 +1,5 @@
 # Ved Panse
 
-Mathematics–Computer Science and Data Science @ UC San Diego.
-
 I work on getting heavy computation to run within tight memory, latency and hardware constraints. Lately, that has meant embedded systems, runtimes, scheduling and distributed execution.
 
 ## Work
@@ -19,6 +17,6 @@ I work on getting heavy computation to run within tight memory, latency and hard
 
 ## Other things I do
 
-Competitive programming (7th/60, ICPC SoCal 2026) and mathematics (2nd, UCSD Integration Bee).
+Competitive programming (7th/60, ICPC SoCal 2026) and mathematics (2nd, Integration Bee).
 
 [vedpanse.com](https://vedpanse.com) · [Contact](https://vedpanse.com#contact)
